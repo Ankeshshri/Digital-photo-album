@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Photo Album</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Digital Photo Album</h1>
+
+    <!-- Upload Image -->
+    <div class="upload-section">
+        <input type="file" id="imageInput" accept="image/*" multiple>
+        <button onclick="uploadImages()">Upload</button>
+    </div>
+
+    <!-- Gallery -->
+    <h2>Gallery</h2>
+    <div id="gallery"></div>
+
+    <!-- Slideshow -->
+    <h2>Slideshow</h2>
+    <div class="slideshow-container">
+        <img id="slideshowImage" src="" alt="">
+        <div class="controls">
+            <button class="control-btn" onclick="prevSlide()">⏮</button>
+            <button class="control-btn" id="playPauseBtn" onclick="togglePlayPause()">▶</button>
+            <button class="control-btn" onclick="nextSlide()">⏭</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
